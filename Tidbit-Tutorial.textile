@@ -4,7 +4,7 @@ h2. Step 1: Clone from github
 
 To obtain Tidbit, first ‘cd’ to the root directory of your Sugar installation. Then:
 
-@git://github.com/sugarcrm/Tidbit.git@
+@git clone git://github.com/sugarcrm/Tidbit.git@
 
 This will create a 'Tidbit' directory in your Sugar installation's root directory. 
 
