@@ -1,3 +1,7 @@
+h1. What is Tidbit?
+
+Tidbit is a data generation tool for the SugarCRM application.
+
 h1. Tidbit Tutorial
 
 This tutorial will guide you step-by-step through the process of installing and running Tidbit.  The only requirement is a working installation of "SugarCRM":http://www.sugarcrm.com.
