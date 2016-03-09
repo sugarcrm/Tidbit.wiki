@@ -33,3 +33,11 @@ The '--allmodules' flag tells Tidbit to generate records for any custom modules 
 For a complete listing of command line options, you can display the usage string with the following:
 
 @php install_cli.php -h@
+
+h2. Useful Articles how to extend or change Tidbit
+
+* [[Tidbit CLI arguments|Tidbit-CLI-arguments]]
+* [[How to add add new module to generate data with Tidbit|How-to-add-add-new-module-to-generate-data-with-Tidbit]]
+* [[How to add new One to Many relation between two modules|How-to-add-new-Many-to-Many-relation-between-two-modules]]
+* [[How to add new Many to Many relation between two modules|How-to-add-new-Many-to-Many-relation-between-two-modules]]
+* [[Data population rules|Data-population-rules]]
