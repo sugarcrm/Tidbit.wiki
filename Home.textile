@@ -42,6 +42,6 @@ h2. Useful Articles how to extend or change Tidbit
 
 * [[Tidbit CLI arguments|Tidbit-CLI-arguments]]
 * [[How to add add new module to generate data with Tidbit|How-to-generate-data-for-new-Modules]]
-* [[How to add new One to Many relation between two modules|How-to-add-new-Many-to-Many-relationship]]
-* [[How to add new Many to Many relation between two modules|How-to-add-new-Many-to-Many-relationship]]
+* [[How to add new One to Many relation between two modules|How-to-add-a-new-One-to-Many-relationship]]
+* [[How to add new Many to Many relation between two modules|How-to-add-a-new-Many-to-Many-relationship]]
 * [[Tidbit Data population rules|Data-population-rules]]
