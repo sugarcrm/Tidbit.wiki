@@ -1,6 +1,6 @@
 ### Parameters Description and comments
 
-| Parameter     | Value Required | Default | Short Description | Description | Comments |
+| Parameter     | Required? | Default | Name | Description | Comments |
 | ------------- |:--------------:|:-------:| ----------------- | ----------- | -------- | 
 | **-l** | yes  | 1000| Load Factor | Load Factor is used to modify total number of records that will be created for each module. The ratio between Accounts and the other modules is set in `install_config.php`. | One of the most useful parameters to check when your are going to generate a large number of records for a Sugar instance. |
 | **-u** | yes | 100 | Number of Users | The number of Users to generate. If not specified, then the number of users is 1/10th of loadFactor. | Also affects on Number of Teams that will be created. |
