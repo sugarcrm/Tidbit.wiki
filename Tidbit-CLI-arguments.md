@@ -18,7 +18,7 @@
 | **-s** | yes | 10 | TeamSet Size | Specify the number of teams per team set and per record | |
 | **--fullteamset** | no | false | Full TeamSets | When enabled, builds fully intersected teamset list. | |
 | **--with-tags** | no | false | Tag generation | When enabled, creates Tags and relationships. Works for Sugar 7.7+. | |
-| **--insert_batch_size ** | yes | 20 | Insert Buffer | Number of VALUES to be added to one INSERT statement for bean data. Does Not include relations for now. Depends on storage type | Increasing default is recommended but may require increasing of MySQL insert buffer size too |
+| **--insert_batch_size** | yes | 20 | Insert Buffer | Number of VALUES to be added to one INSERT statement for bean data. Does Not include relations for now. Depends on storage type | Increasing default is recommended but may require increasing of MySQL insert buffer size too |
 | **--iterator** | yes | false | ?Iterator? | This will only insert in the DB the last (count) records specified, meanwhile the iterator will continue running in the loop. Used to check for orphaned records. | |
 | **--allmodules** | no | false | All Modules | Automatically detect all installed modules and generate data for them. | While this option exists, it is recommended to explicitly set up modules in config file |
 | **--allrelationships** | no | false | All Relationships | Automatically detect all relationships and generate data for them. | While this option exists, it is recommended to explicitly set up relationships in the config file. |
