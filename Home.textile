@@ -41,7 +41,7 @@ If you now open Sugar in your browser you will see it is populated with CRM data
 h2. Useful Articles how to extend or change Tidbit
 
 * [[Tidbit CLI arguments|Tidbit-CLI-arguments]]
-* [[How to add add new module to generate data with Tidbit|How-to-add-add-new-module-to-generate-data-with-Tidbit]]
-* [[How to add new One to Many relation between two modules|How-to-add-new-Many-to-Many-relation-between-two-modules]]
-* [[How to add new Many to Many relation between two modules|How-to-add-new-Many-to-Many-relation-between-two-modules]]
-* [[Tidbit Data population rules|Tidbit-Data-population-rules]]
+* [[How to add add new module to generate data with Tidbit|How-to-generate-data-for-new-Modules]]
+* [[How to add new One to Many relation between two modules|How-to-add-new-Many-to-Many-relationship]]
+* [[How to add new Many to Many relation between two modules|How-to-add-new-Many-to-Many-relationship]]
+* [[Tidbit Data population rules|Data-population-rules]]
