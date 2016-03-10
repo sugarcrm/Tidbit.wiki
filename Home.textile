@@ -34,6 +34,9 @@ For a complete listing of command line options, you can display the usage string
 
 @php install_cli.php -h@
 
+h2. Step 3: Sugar is ready for testing!
+If you now open Sugar in your browser you will see it is populated with CRM data. It is ready for you to perform your testing!
+
 h2. Useful Articles how to extend or change Tidbit
 
 * [[Tidbit CLI arguments|Tidbit-CLI-arguments]]
