@@ -27,12 +27,14 @@ Another example:
 
 @php install_cli.php -l 50 -o --allmodules --allrelationships@
 
-Like the prior example, we use a 'load' argument.  The '-o' flag is for 'obliterate' mode.  This will erase all data in tables populated by Tidbit before creating new data.  
+Like in the prior example, we use a 'load' argument.  The '-o' flag is for 'obliterate' mode.  This will erase all data in tables populated by Tidbit before creating new data.  
 The '--allmodules' flag tells Tidbit to generate records for any custom modules built using Module Builder.  The '--allrelationships' flag tells Tidbit to generate relationships between the records it creates whenever possible.  
 
 For a complete listing of command line options, you can display the usage string with the following:
 
 @php install_cli.php -h@
+
+Documentation of command line options can be found in [[this article|Tidbit-CLI-arguments]].
 
 h2. DONE: Sugar is ready for testing!
 
