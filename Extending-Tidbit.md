@@ -1,4 +1,4 @@
-### Extend or Change Tidbit
+### Extending or Changing Tidbit
 
 List of Useful Articles how to extend or change Tidbit data population logic
 * [[Tidbit CLI arguments|Tidbit-CLI-arguments]]
