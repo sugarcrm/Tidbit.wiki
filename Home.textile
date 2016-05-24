@@ -16,11 +16,11 @@ This will create a 'Tidbit' directory in your Sugar installation's root director
 
 Then Download composer
 
-curl -sS https://getcomposer.org/installer | php
+@curl -sS https://getcomposer.org/installer | php@
 
 Install composer dependencies inside Tidbit directory
 
-./composer.phar install
+@./composer.phar install@
 
 h2. Step 2: Run Tidbit command line script
 
