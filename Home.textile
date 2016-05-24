@@ -14,6 +14,14 @@ To download Tidbit, first ‘cd’ to the root directory of your Sugar installat
 
 This will create a 'Tidbit' directory in your Sugar installation's root directory. 
 
+Then Download composer
+
+curl -sS https://getcomposer.org/installer | php
+
+Install composer dependencies inside Tidbit directory
+
+./composer.phar install
+
 h2. Step 2: Run Tidbit command line script
 
 First, 'cd' to your Tidbit directory.  The command-line interface script for Tidbit is *install_cli.php*.  Here's a simple usage example:
