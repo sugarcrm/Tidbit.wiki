@@ -1,0 +1,1 @@
+Please submit your questions or documentation issues in [Issues section](https://github.com/sugarcrm/Tidbit/issues) 
