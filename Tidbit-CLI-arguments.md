@@ -12,7 +12,7 @@
 | **--as_last_rec** | yes | all | AS Last Records | Populate activity stream for last N records in module | Works with `--as_populate` key only. Populate last N records of each module. By default, all available records are populated with activities.| |
 | **--as_number** | yes | 10 | Activity Number | Works with `--as_populate` key only. Sets the number of ActivityStream records to be created for each module record. The default is 10. | |
 | **--as_buffer** | yes | 1000 | Activity Stream Insert Buffer | Works with `--as_populate` key only. Sets the size of ActivityStream insertion buffer (default 1000) | Increasing default is recommended but may require increasing of MySQL insert buffer size too or other storage options |
-| **--storage** | yes | mysql | Storage Type | Storage name, you have next options: `mysql` `oracle` or `csv` | Based on your environment, you need to decide which storage type should be used |
+| **--storage** | yes | mysql | Storage Type | Storage name, you have next options: `mysql` `oracle`, `db2`  or `csv` | Based on your environment, you need to decide which storage type should be used |
 | **-d** | no | false | Debug Mode | Enables Debug Mode. With Debug Mode, all queries will be logged in a file called 'executedQueries.txt' in your Tidbit folder. | Often needed by developers customizing Tidbit. |
 | **-x** | yes | 0 | Commit batch | How often to commit module records - important on some DBs like IBM DB2. Default behavior is to not batch. | |
 | **-s** | yes | 10 | TeamSet Size | Specify the number of teams per team set and per record | |
@@ -52,4 +52,9 @@ $ php -f install_cli.php -- -o --tba -tba_level full
 Controlling INSERT_BATCH_SIZE (MySQL Support only for now)
 ```
 $ php -f install_cli.php -- -o --insert_batch_size 1000
+```
+
+Using DB2 storage example (mysql/oracle/db2 can be used, depending on Sugar installation and DB usage)
+```
+$ php -f install_cli.php -- -o --sugar_path /some/sugar/path --storage db2
 ```
