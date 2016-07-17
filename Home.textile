@@ -28,7 +28,7 @@ First, 'cd' to your Tidbit directory.  The command-line interface script for Tid
 
 @php install_cli.php -l 10@
 
-This uses a 'load' factor of 10, meaning that 10 Accounts will be created, and records in other modules will be created in proportion to that number of accounts.  The ratios are controlled by the values in the $modules array, located in *install_config.php*.
+This uses a 'load' factor of 10, meaning that 10 Accounts will be created, and records in other modules will be created in proportion to that number of accounts.  The ratios are controlled by the values in the $modules array, located in *config/config.php*.
 $modules is an array that maps module names to integer values.  The default settings map 'Accounts' to 1000 and 'Contacts' to 4000, so 4 Contacts will be created for every 1 Account.  
 
 Another example:
