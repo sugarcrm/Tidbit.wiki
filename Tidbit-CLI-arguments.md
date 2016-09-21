@@ -24,37 +24,39 @@
 
 ### Parameters Combination examples
 
+Please note that examples are using ```./bin/tidbit```. When Tidbit installed globally just ```tidbit``` should be used. If Tidbit is part of your application (installed as dependency) - please use ```./vendor/bin/tidbit```
+
 Clean out existing seed data when generating new data set:
 ```
-$ php -f install_cli.php -- -c
+$ ./bin/tidbit -- -c
 ```
 
 Insert 500 users:
 ```
-$ php -f install_cli.php -- -u 500
+$ ./bin/tidbit -- -u 500
 ```
 
 Obliterate all data when generating new records with 400 users:
 ```
-$ php -f install_cli.php -- -o -u 400
+$ ./bin/tidbit -- -o -u 400
 ```
 
 Create data using a load factor of 10, automatically detecting modules and automatically adding relationships.
 ```
-$ php -f install_cli.php -- -l 10 -o --allmodules --allrelationships
+$ ./bin/tidbit -- -l 10 -o --allmodules --allrelationships
 ```
 
 Generate TeamBasedACL action restrictions for chosen level
 ```
-$ php -f install_cli.php -- -o --tba -tba_level full
+$ ./bin/tidbit -- -o --tba -tba_level full
 ```
 
 Controlling INSERT_BATCH_SIZE (MySQL Support only for now)
 ```
-$ php -f install_cli.php -- -o --insert_batch_size 1000
+$ ./bin/tidbit -- -o --insert_batch_size 1000
 ```
 
 Using DB2 storage example (mysql/oracle/db2 can be used, depending on Sugar installation and DB usage)
 ```
-$ php -f install_cli.php -- -o --sugar_path /some/sugar/path --storage db2
+$ ./bin/tidbit -- -o --sugar_path /some/sugar/path --storage db2
 ```
