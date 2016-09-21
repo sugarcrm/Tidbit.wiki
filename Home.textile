@@ -44,7 +44,9 @@ Install composer dependencies inside Tidbit directory
 
 h2. Step 2: Run Tidbit command line script
 
-First, 'cd' to your Tidbit directory.  The command-line interface script for Tidbit is *install_cli.php*.  Here's a simple usage example:
+Please note that examples are using ```./bin/tidbit```. When Tidbit installed globally just ```tidbit``` should be used. If Tidbit is part of your application (installed as dependency) - please use ```./vendor/bin/tidbit```
+
+First, 'cd' to your Tidbit directory.  The command-line interface script for Tidbit is *./bin/tidbit*.  Here's a simple usage example:
 
 ```$ ./bin/tidbit -l 10```
 
